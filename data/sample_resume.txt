@@ -1,0 +1,19 @@
+Candidate Name
+Kitchener, ON
+
+SUMMARY
+Entry-level data analyst with Excel, Power BI, SQL coursework, and municipal reporting experience.
+
+EXPERIENCE
+MIS Specialist, Municipal Office
+Handled citizen service queries and supported reporting for sanitation and tax-related operations.
+Prepared Excel reports and tracked service requests for internal review.
+Identified duplicate entries during a portal rollout and reported issues to the team.
+
+PROJECTS
+Built a Power BI dashboard using sample campaign data to compare marketing performance.
+Used SQL queries to clean and summarize records for reporting.
+
+EDUCATION
+Applied AI and Machine Learning program
+IBM Data Analyst Certificate

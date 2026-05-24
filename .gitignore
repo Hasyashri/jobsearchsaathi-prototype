@@ -1,0 +1,6 @@
+# ignore all virtual environment
+.venv/
+# ignore all pycache
+__pycache__/
+# ignore all log files
+*.log
